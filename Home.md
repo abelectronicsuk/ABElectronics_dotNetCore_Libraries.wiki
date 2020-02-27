@@ -2,13 +2,11 @@
 
 This is the .Net Core Library to work with Raspberry Pi expansion boards from <https://www.abelectronics.co.uk>.
 
-The AB Electronics .Net Core Library in the ABElectronics_Win10IOT_Libraries directory contains classes for the following Raspberry Pi expansion boards:
-
-**This library is not compatible with the direct memory mapped driver (DMAP).**
+The AB Electronics .Net Core Library in the ABElectronicsUK directory contains the library files.
 
 ## Installing The Library ##
 
-To install ABElectronics-Windows10-IOT, run the following command in the Package Manager Console 
+To install ABElectronicsUK, run the following command in the Package Manager Console 
 ``` powershell
 Install-Package ABElectronics_Win10IOT_Libraries 
 ```
